@@ -3,3 +3,5 @@ Welcome to the Grocery wiki! The Grocery repository and Grocery App project are 
 [Functional Requirements](https://github.com/avaldez125/Grocery/wiki/Functional-requirements)
 
 [Non-Functional Requirements](https://github.com/avaldez125/Grocery/wiki/Non-functional-requirements)
+
+[Use-Case Diagram](https://github.com/avaldez125/Grocery/wiki/Use-Case-Diagram)
