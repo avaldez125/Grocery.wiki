@@ -1,7 +1,10 @@
-Functional requirements for the Grocery App project are as follows:
+# Functional Requirements
 
-1. Customers should be able to request help via email or phone for issues they encounter
-2. Customers should be able to place orders via the app
-3. Customers should be able to preview items and add them to a cart
-4. Customers should be able to add multiple items to their cart
-5. Customers should be able to preview the total and subtotal of a cart before purchasing
+|  ID  | Requirement | Priority | Comment |
+|  --- | ---         | ---      | ---     |
+|  1 | Request Help | High | None |
+|  2 | Place Orders | High | None |
+|  3 | Preview Items | High | None |
+|  4 | Add Multiple Cart Items | Low | None |
+|  5 | Preview Total and Subtotal of Cart | High | None |
+
